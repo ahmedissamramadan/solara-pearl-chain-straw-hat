@@ -1,0 +1,22 @@
+# Gitignore for Solara Pearl & Chain Straw Hat Project
+
+# Ignore massive raw source images (>190MB)
+*20260619*.jpeg
+*20260619*.jpg
+*20260620*.jpeg
+*20260620*.jpg
+CRITICAL_PRODUCT_PRESERVATION_RULES__Use_*.jpeg
+Create_a_Pinterest-worthy_*.jpeg
+Create_a_premium_*.jpeg
+Create_an_Instagram_*.jpeg
+Premium_editorial_*.jpeg
+The_Ultimate_Synthesis_*.jpeg
+
+# Ignore local build directories
+dist/
+node_modules/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+*.log

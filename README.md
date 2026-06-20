@@ -3,7 +3,7 @@
 
 This repository contains the source code for the high-converting, premium-luxury landing page designed for the **Solara Pearl & Chain Straw Hat** (signature name: **The Riviera Trilby** / SKU: `SCH1-450`).
 
-### 🔗 Production Live Demo: [https://macho-playground.surge.sh/](https://macho-playground.surge.sh/)
+### 🔗 Production Live Demo: [https://ahmedissamramadan.github.io/solara-pearl-chain-straw-hat/](https://ahmedissamramadan.github.io/solara-pearl-chain-straw-hat/)
 
 ---
 
